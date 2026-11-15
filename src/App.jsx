@@ -206,6 +206,7 @@ const projects = [
     stack: ['React', 'Node.js', 'Express', 'MongoDB', 'Redux', 'Tailwind CSS'],
     links: [
       { label: 'Source Code', href: 'https://github.com/Borifan02/E_commerce_website', icon: 'bxl-github' },
+      { label: 'Live Demo', href: 'https://e-commerce-website-fx7f.vercel.app/', icon: 'bx-link-external' },
       { label: 'Case Study', href: `${BASE_URL}case-study-ecommerce.html`, icon: 'bx-book-open' },
     ],
   },
