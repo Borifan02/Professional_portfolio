@@ -190,7 +190,7 @@ const projects = [
     name: 'Next-Gen E-Commerce Platform',
     tagline: 'High-conversion online storefront with complete order & cart pipeline',
     category: ['react', 'fullstack'],
-    image: `${BASE_URL}image/nubelson-fernandes--Xqckh_XVU4-unsplash.jpg`,
+    image: `${BASE_URL}image/e_commerce.png`,
     featured: false,
     description:
       'Modern, high-performance online shopping platform featuring real-time product filtering, persistent shopping cart state, checkout integration, and an administrative inventory management portal.',
